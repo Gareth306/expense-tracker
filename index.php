@@ -67,7 +67,8 @@ if ($result) {
             <div class="text-end">
                 <div class="text-uppercase small">Total spend</div>
                 <div class="h3 mb-0">$<?= number_format($summary['total_expenses'], 2) ?></div>
-                <div class="mt-2">
+                <div class="mt-2 d-flex gap-2 justify-content-end">
+                    <a href="download_index.php" class="btn btn-outline-light btn-sm">Download index.php</a>
                     <a href="reports.php" class="btn btn-light btn-sm">View Reports</a>
                 </div>
             </div>
